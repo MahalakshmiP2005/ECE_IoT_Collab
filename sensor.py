@@ -1,1 +1,1 @@
-#program notes
+print('Reading soil moisture sensor data')
